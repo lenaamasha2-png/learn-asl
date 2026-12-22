@@ -10,7 +10,7 @@ const $ = id => document.getElementById(id);
 const isLetter = id => id in LETTERS;
 const nameOf = id => id[0] === "#" ? id.slice(1).split("").join("-") : isLetter(id) ? id : WORDS[id].name;
 const tipOf = id => isLetter(id) ? TIPS[id] : WORDS[id].tip;
-const pic = (l, alt) => `<img src="signs/${l}.png" alt="${alt}">`;
+const pic = (l, alt) => `<img src="${LETTER_PICS[l]}" alt="${alt}">`;
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const byId = id => LESSONS.find(l => l.id === id);
 const stageOf = id => STAGES.find(s => s.lessons.includes(id));
@@ -130,7 +130,7 @@ function trailMap(now) {
   const here = STAGES[Math.min(now, 10) - 1], line = p => p.map(([x, y], i) => (i ? "L" : "M") + (x * 1000).toFixed(1) + " " + (y * 1700).toFixed(1)).join("");
   const walked = TRAIL.filter(p => p[1] <= (now > 10 ? 1 : here.at[1]));
   return `<div class="trailmap"><div class="land">
-    <img src="map/trail.webp" srcset="map/trail-small.webp 1500w, map/trail.webp 2400w" sizes="(max-width: 640px) 210vw, 1400px" width="2400" height="4080" alt="">
+    <img src="${TRAIL_PIC}" width="2400" height="4080" alt="">
     <svg viewBox="0 0 1000 1700" aria-hidden="true"><path class="edge" d="${line(walked)}"/><path class="walked" d="${line(walked)}"/></svg>
     <ol>${STAGES.map(s => {
       const passed = save.steps[s.n], open = isOpen(s), cur = s.n === now;

@@ -1,5 +1,5 @@
 // The road map, lessons, letters, words and questions. The movement of each word is in signs.js.
-// Letters use the picture signs/<LETTER>.png.
+// Letters use the picture signs/<LETTER>.png, built into pictures.js.
 
 const LETTERS = {
   A: "Make a fist. Rest your thumb straight up against the side of it.",

@@ -120,10 +120,10 @@ input{font:600 22px Figtree,system-ui,sans-serif;text-transform:uppercase;paddin
 .board strong{display:block;font-size:19px;line-height:1.15}.board small{font-size:14px;color:#ffe6bd}
 .cur .board{background:#122b3c;border-color:#e8664a}.land a:hover .board{text-decoration:underline}
 .mini{width:22px;height:22px}
-.view{background:url(map/trail-small.webp) no-repeat;--s:1500px;background-size:var(--s) auto;background-position:calc(50% - (var(--x) - .5)*var(--s)) calc(50% - (var(--y) - .5)*var(--s)*1.7)}
+.view{background-repeat:no-repeat;--s:1500px;background-size:var(--s) auto;background-position:calc(50% - (var(--x) - .5)*var(--s)) calc(50% - (var(--y) - .5)*var(--s)*1.7)}
 .view{background-position:calc(var(--at,50%) - var(--x)*var(--s)) calc(var(--mid,130px) - var(--y)*var(--s)*1.7)}
 .place{position:relative;min-height:300px;display:flex;align-items:center;background:var(--c)}
-.place .view{position:absolute;inset:0;--at:68vw;--mid:165px;--s:max(2300px,220vw);background-image:url(map/trail.webp)}
+.place .view{position:absolute;inset:0;--at:68vw;--mid:165px;--s:max(2300px,220vw)}
 .place .wrap{position:relative}
 .plaque{display:inline-block;max-width:430px;background:#fff;color:#122b3c;border:4px solid #122b3c;border-radius:18px;padding:20px 26px;box-shadow:0 6px 0 #0004}.plaque p{margin:0}.plaque h1{margin:4px 0 8px;font-size:clamp(28px,4.4vw,44px)}
 .end .view{height:220px;border-radius:20px;margin-bottom:22px;--at:50%;--mid:120px;--at:min(46vw,500px)}
